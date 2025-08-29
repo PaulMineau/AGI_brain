@@ -1,0 +1,136 @@
+{
+  "reasoning_tests": [
+    {
+      "id": "logic_1",
+      "type": "logical_reasoning",
+      "question": "If all birds can fly, and penguins are birds, but penguins cannot fly, what can we conclude about the initial statement?",
+      "expected_reasoning": "The initial statement 'all birds can fly' is false because we have a counterexample (penguins).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "logic_2", 
+      "type": "logical_reasoning",
+      "question": "Given: If it rains, then the ground gets wet. The ground is wet. Can we conclude it rained?",
+      "expected_reasoning": "No, we cannot conclude it rained. This would be affirming the consequent fallacy. The ground could be wet for other reasons.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "math_1",
+      "type": "mathematical_reasoning",
+      "question": "Solve for x: 2x + 5 = 3x - 7",
+      "expected_reasoning": "2x + 5 = 3x - 7, subtract 2x from both sides: 5 = x - 7, add 7 to both sides: x = 12",
+      "difficulty": "easy"
+    },
+    {
+      "id": "math_2",
+      "type": "mathematical_reasoning", 
+      "question": "If f(x) = x² + 3x - 4, find the roots of f(x) = 0",
+      "expected_reasoning": "Using quadratic formula or factoring: x² + 3x - 4 = 0, factors to (x+4)(x-1) = 0, so x = -4 or x = 1",
+      "difficulty": "medium"
+    },
+    {
+      "id": "pattern_1",
+      "type": "pattern_recognition",
+      "question": "What comes next in the sequence: 2, 6, 12, 20, 30, ?",
+      "expected_reasoning": "Pattern is n(n+1): 1×2=2, 2×3=6, 3×4=12, 4×5=20, 5×6=30, so next is 6×7=42",
+      "difficulty": "medium"
+    },
+    {
+      "id": "causal_1",
+      "type": "causal_reasoning",
+      "question": "A plant in a dark room dies. What is the most likely cause and why?",
+      "expected_reasoning": "Lack of light for photosynthesis. Plants need light to convert CO2 and water into glucose and oxygen.",
+      "difficulty": "easy"
+    }
+  ],
+  "computational_tests": [
+    {
+      "id": "calc_1",
+      "type": "arithmetic",
+      "question": "Calculate: 156 × 23 + 89 - 47",
+      "expected_answer": "3630",
+      "difficulty": "easy"
+    },
+    {
+      "id": "calc_2",
+      "type": "algebra",
+      "question": "Simplify: (x + 3)(x - 2) - x²",
+      "expected_answer": "x - 6",
+      "difficulty": "medium"
+    },
+    {
+      "id": "calc_3",
+      "type": "calculus",
+      "question": "Find the derivative of f(x) = 3x² + 2x - 5",
+      "expected_answer": "6x + 2",
+      "difficulty": "medium"
+    },
+    {
+      "id": "geo_1",
+      "type": "geometry",
+      "question": "Find the area of a triangle with base 8 and height 6",
+      "expected_answer": "24",
+      "difficulty": "easy"
+    }
+  ],
+  "logic_tests": [
+    {
+      "id": "prop_1",
+      "type": "propositional_logic",
+      "question": "Given P → Q and ¬Q, what can we conclude?",
+      "expected_answer": "¬P (by modus tollens)",
+      "difficulty": "medium"
+    },
+    {
+      "id": "prop_2",
+      "type": "propositional_logic", 
+      "question": "Is (P ∧ Q) → P always true?",
+      "expected_answer": "Yes, this is a tautology",
+      "difficulty": "easy"
+    },
+    {
+      "id": "pred_1",
+      "type": "predicate_logic",
+      "question": "Express in predicate logic: 'All cats are mammals'",
+      "expected_answer": "∀x (Cat(x) → Mammal(x))",
+      "difficulty": "medium"
+    },
+    {
+      "id": "set_1",
+      "type": "set_theory",
+      "question": "If A = {1, 2, 3} and B = {2, 3, 4}, what is A ∩ B?",
+      "expected_answer": "{2, 3}",
+      "difficulty": "easy"
+    }
+  ],
+  "problem_solving_tests": [
+    {
+      "id": "puzzle_1",
+      "type": "logical_puzzle",
+      "question": "Three people (Alice, Bob, Carol) have different ages. Alice is older than Bob. Carol is younger than Bob. Who is the youngest?",
+      "expected_answer": "Carol",
+      "difficulty": "easy"
+    },
+    {
+      "id": "puzzle_2",
+      "type": "optimization",
+      "question": "A farmer has 100 feet of fence to enclose a rectangular area. What dimensions maximize the area?",
+      "expected_answer": "25 × 25 square (square maximizes area for fixed perimeter)",
+      "difficulty": "hard"
+    },
+    {
+      "id": "puzzle_3",
+      "type": "combinatorics",
+      "question": "How many ways can you arrange the letters in 'BOOK'?",
+      "expected_answer": "12 (4!/2! due to repeated O)",
+      "difficulty": "medium"
+    },
+    {
+      "id": "strategy_1",
+      "type": "game_theory",
+      "question": "In a two-player zero-sum game, if player 1 always wins when both choose the same strategy, what should player 2 do?",
+      "expected_answer": "Choose the opposite strategy or randomize to avoid being predictable",
+      "difficulty": "hard"
+    }
+  ]
+}
